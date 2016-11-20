@@ -1,0 +1,2 @@
+- https://github.com/mattermost/platform/blob/master/model/client.go
+- https://gist.github.com/JLospinoso/c8f1f55c418216b96b32d365195a00ca
